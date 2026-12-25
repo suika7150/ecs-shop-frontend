@@ -35,7 +35,6 @@ coverage
 # 環境變數檔案
 .env
 .env.*
-.env*.local
 
 # 忽略備份和原始文件
 *.bak
